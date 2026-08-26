@@ -79,20 +79,3 @@ A interface foi desenvolvida para funcionar em:
 *  Notebooks
 *  Celulares
 *  Tablets
-
-## 🎯 Objetivo acadêmico
-
-Este projeto foi desenvolvido para praticar conceitos de:
-
-* Desenvolvimento Web
-* HTML e CSS
-* JavaScript
-* Manipulação do DOM
-* Eventos
-* Armazenamento local
-* Cálculos com JavaScript
-* Criação de gráficos
-* Design responsivo
-
----
-
